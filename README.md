@@ -9,3 +9,11 @@ Original code, analytical implementations, text and design in this edition may b
 Readable application source is available at [source/app.js](https://rizahmurseli.github.io/urban-observatory-map/source/app.js). The repository contains the publishing workflow; GitHub Actions synchronizes the checksummed educational build every six hours and publishes it to Pages. It needs no access credential for the original development repository.
 
 [Open the map](https://rizahmurseli.github.io/urban-observatory-map/)
+
+## Compare cities
+
+[Open the comparison](https://rizahmurseli.github.io/urban-observatory-map/compare.html). Select up to 12 settlements within one country or across countries. Presets cover Kosovo, the Balkans plus Istanbul, and a selection of world capitals. Maps use a common 10, 25, 50 or 75 km square extent and synchronized years. Evolution and Tracker are separate products. Colors distinguish decades for Evolution and individual years for Tracker. Areas are sampled estimates inside the box, not complete municipal totals.
+
+Exports include PNG, full-series CSV and 30-second Full HD video (MP4 where supported, otherwise WebM), with legend and authorship. Analyses and video rendering run on the visitor’s device. Original code retains the noncommercial education/research license.
+
+The main map’s guides and radial explanation are collapsed initially. Comparison focus mode hides setup controls; day and night appearances share the same data palette.
