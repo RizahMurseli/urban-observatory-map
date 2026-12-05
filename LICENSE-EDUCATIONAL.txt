@@ -1,0 +1,36 @@
+Rizah Murseli — Education and Research Noncommercial License 1.0
+Copyright (c) 2026 Rizah Murseli.
+
+This license applies to the author's original software, analytical implementations,
+text and design distributed in the browser-processing educational edition of
+Global Urban Observatory. It does not apply to third-party works or datasets.
+
+Permission is granted, free of charge, to use, study, copy, modify and redistribute
+this edition for noncommercial educational and research purposes, provided that:
+1. Credit is retained: "Concept, analysis and development: Rizah Murseli · 2026".
+2. This license and the relevant third-party notices accompany redistributed copies.
+3. Modified versions clearly identify the changes and their author, and do not
+   imply endorsement by Rizah Murseli.
+4. Original material included in a modified or redistributed version remains
+   available under these same noncommercial educational and research conditions.
+
+Commercial use, sale, paid redistribution, and incorporation in a commercial
+product or service require separate written permission from Rizah Murseli.
+Noncommercial means not primarily intended for commercial advantage or monetary
+compensation. Ordinary noncommercial teaching and research are permitted.
+
+The software is provided AS IS, without warranty. The author is not liable for
+claims or damages arising from its use. Analytical outputs are estimates and
+scenarios, not official planning documents or official SDG reporting.
+
+Third-party software, data and base maps retain their own licenses, attribution
+requirements and service terms. This license grants no additional rights to them.
+
+SHQIP — Përmbledhje shpjeguese
+Lejohet përdorimi, studimi, kopjimi, përshtatja dhe rishpërndarja për edukim e
+kërkim jokomercial, me autorësinë "Koncepti, analiza dhe zhvillimi: Rizah Murseli ·
+2026", ruajtjen e licencës dhe njoftimeve të burimeve, si dhe shënimin e qartë të
+ndryshimeve. Pjesët origjinale ruajnë të njëjtat kushte edhe në versione të
+përshtatura. Përdorimi komercial kërkon leje të veçantë me shkrim. Programi ofrohet
+pa garanci; rezultatet nuk përbëjnë dokument planifikimi ose raportim zyrtar SDG.
+Licencat e të dhënave dhe bibliotekave të palëve të treta mbeten të pandryshuara.
