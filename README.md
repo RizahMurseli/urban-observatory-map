@@ -17,3 +17,5 @@ Readable application source is available at [source/app.js](https://rizahmurseli
 Exports include PNG, full-series CSV and 30-second Full HD video (MP4 where supported, otherwise WebM), with legend and authorship. Analyses and video rendering run on the visitor’s device. Original code retains the noncommercial education/research license.
 
 The main map’s guides and radial explanation are collapsed initially. Comparison focus mode hides setup controls; day and night appearances share the same data palette.
+
+The comparison also offers an exploratory joined 1985–2026 Evolution + Tracker series. It retains Evolution detections through 2015 and adds newly detected Tracker pixels from 2017 onward. The Tracker 2016 baseline is excluded as an annual observation; different methods and native resolutions prevent treating the joined series as homogeneous. This option is included in PNG, CSV and video exports.
