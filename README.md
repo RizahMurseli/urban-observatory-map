@@ -19,3 +19,5 @@ Exports include PNG, full-series CSV and 30-second Full HD video (MP4 where supp
 The main map’s guides and radial explanation are collapsed initially. Comparison focus mode hides setup controls; day and night appearances share the same data palette.
 
 The comparison also offers an exploratory joined 1985–2026 Evolution + Tracker series. It retains Evolution detections through 2015 and adds newly detected Tracker pixels from 2017 onward. The Tracker 2016 baseline is excluded as an annual observation; different methods and native resolutions prevent treating the joined series as homogeneous. This option is included in PNG, CSV and video exports.
+
+Official-language localization includes prebuilt Vietnamese and expanded labels for statistics, guides and dynamic narratives. Base UI conversion finishes before DOM localization, avoiding mixed Albanian/native labels. Shipped dictionary updates override stale cached translations; source acronyms and license identifiers stay unchanged.
